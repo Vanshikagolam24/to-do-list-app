@@ -1,0 +1,215 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url('url("https://img.freepik.com/free-vector/beige-leafy-watercolor-background-vector_53876-136491.jpg?semt=ais_hybrid&w=740&q=80");') ;
+  /* You can use any image name here */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+#todo-container {
+  background: rgba(255, 255, 255, 0.9); /* Transparent white so image shows */
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+  width: 90%;
+  max-width: 400px;
+  box-sizing: border-box;
+ backdrop-filter: blur(5px); /* Slight blur for a glassy look */
+}
+
+h2 {
+  text-align: center;
+  color: #228b22;
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+}
+
+#todo-input {
+  width: 70%;
+  padding: 10px;
+  margin-right: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+#add-btn {
+  padding: 10px 15px;
+  border: none;
+  background: #228b22;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  padding: 10px;
+  background: #f9f9f9;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 5px;
+  word-wrap: break-word;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: grey;
+}
+
+.delete-btn {
+  background: red;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+/* --------- RESPONSIVENESS --------- */
+
+@media (max-width: 480px) {
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  #todo-input {
+    width: 65%;
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+
+  #add-btn {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+  }
+
+  li {
+    font-size: 0.9rem;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .delete-btn {
+    margin-top: 5px;
+  }
+}
+/* body{
+    background-image: 
+    font-family: Arial,sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#todo-container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+    width: 350px;
+}
+
+h2 {
+    text-align: center;
+    color: #228b22;
+}
+
+input[type="text"] {
+    width: 75%;
+    padding: 10px;
+    margin-right: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    background: #228b22;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    padding: 10px;
+    background: #f9f9f9;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 5px;
+}
+
+li.completed {
+    text-decoration: line-through;
+    color: grey;
+}
+
+.delete-btn {
+    background: red;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+    @media (max-width: 480px) {
+        h2 {
+            font-size: 1.4rem;
+        }
+
+        #todo-input {
+            width: 65%;
+            font-size: 0.9rem;
+            padding: 8px;
+        }
+
+        #add-btn {
+            font-size: 0.9rem;
+            padding: 8px 12px;
+        }
+
+        li {
+            font-size: 0.9rem;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .delete-btn {
+            margin-top: 5px;
+        }
+    }
+
+    /* Tablets */
+    @media (min-width: 481px) and (max-width: 780px){
+        #todo-container {
+            max-width: 500px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+        }
+    } */
